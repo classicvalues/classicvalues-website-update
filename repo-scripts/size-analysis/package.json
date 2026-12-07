@@ -37,7 +37,7 @@
     "yargs": "17.5.1",
     "@firebase/util": "1.6.0",
     "gzip-size": "7.0.0",
-    "glob": "7.2.0"
+    "glob": "14.0.6"
   },
   "license": "Apache-2.0",
   "devDependencies": {
